@@ -896,4 +896,570 @@
 
     @media (max-width: 900px) {
       .hero-grid, .audit-box {
-        grid-template-columns:
+        grid-template-columns: 1fr;
+      }
+      .hero {
+        padding: 56px 0 70px;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 64px;
+        left: 0;
+        right: 0;
+        background: var(--bg-obsidian);
+        flex-direction: column;
+        padding: 24px;
+        border-bottom: 1px solid var(--border-dark);
+      }
+      .nav-links.open {
+        display: flex;
+      }
+      .menu-toggle {
+        display: block;
+      }
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+      .audit-left, .audit-right {
+        padding: 28px 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand"><span class="brand-dot"></span> editzby<span>parinita</span></a>
+      <button class="menu-toggle" id="menuBtn" aria-label="Menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#work">What We Craft</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why-us">Why Us</a></li>
+        <li><a href="#free-audit">Free Audit</a></li>
+        <li>
+          <a href="https://www.instagram.com/editzbyparinita?fqnt=NmhndGloZjAxbWpl" target="_blank" rel="noopener noreferrer" class="btn btn-fire" style="padding: 9px 18px;">
+            DM @editzbyparinita
+          </a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-pill">✨ editzbyparinita • Media Ads & Creative Growth Studio</div>
+        <h1>Grow Your Business <span class="grad-text">With Scroll-Stopping Ads & Edits</span></h1>
+        <p>Take your business to the next level! Partner with <strong>editzbyparinita</strong> and unlock endless growth opportunities through Meta Ads, Google Ads, SEO, Websites, Viral Reels & Posters.</p>
+
+        <div class="hero-btns">
+          <a href="https://www.instagram.com/editzbyparinita?fqnt=NmhndGloZjAxbWpl" target="_blank" rel="noopener noreferrer" class="btn btn-fire">
+            📩 DM Now for Free Audit →
+          </a>
+          <a href="#free-audit" class="btn btn-outline-light">Fill Audit Form / Mail Us</a>
+        </div>
+
+        <div class="trust-row">
+          <span><i>✓</i> Freelance-Friendly Pricing</span>
+          <span><i>✓</i> Direct Instagram DM & Mail</span>
+          <span><i>✓</i> On-Time Delivery</span>
+        </div>
+      </div>
+
+      <div class="hero-offer">
+        <div class="offer-head">
+          <h3>Free Growth & Ads Audit</h3>
+          <span class="badge-free">100% Free</span>
+        </div>
+        <ul class="offer-items">
+          <li>
+            <span class="offer-num">1</span>
+            <div><strong>Meta & Google Ads Audit:</strong> Spot targeting leaks & stop wasting ad budget.</div>
+          </li>
+          <li>
+            <span class="offer-num">2</span>
+            <div><strong>Reels & Poster Review:</strong> Improve hooks, thumbnails & visual storytelling.</div>
+          </li>
+          <li>
+            <span class="offer-num">3</span>
+            <div><strong>Website & SEO Check:</strong> Fix conversion blockers & Google ranking gaps.</div>
+          </li>
+          <li>
+            <span class="offer-num">4</span>
+            <div><strong>30-Day Lead Strategy:</strong> Custom organic + paid roadmap sent to your DM/Mail.</div>
+          </li>
+        </ul>
+        <a href="#free-audit" class="btn btn-fire" style="width: 100%;">Claim My Free Audit Slot</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>★</span> Meta Ads & Ads Manager <span>★</span> Google Ads <span>★</span> SEO & Website Development <span>★</span> Video Editing & Reels <span>★</span> Poster, Thumbnail & Flyers <span>★</span> Lead Generation <span>★</span> Free Marketing Audit <span>★</span> Meta Ads & Ads Manager <span>★</span> Google Ads <span>★</span> SEO & Website Development <span>★</span> Video Editing & Reels <span>★</span> Poster, Thumbnail & Flyers <span>★</span> Lead Generation <span>★</span> Free Marketing Audit
+    </div>
+  </div>
+
+  <section id="work" class="showcase-sec">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-tag">What We Craft</span>
+        <h2>Built by editzbyparinita to Grab Attention & Drive Leads</h2>
+        <p>Every reel, poster, website, and ad campaign is crafted to turn viewers into real inquiries.</p>
+      </div>
+
+      <div class="showcase-grid">
+        <div class="work-preview wp-1 reveal">
+          <span class="wp-badge">📣 Paid Media</span>
+          <div>
+            <h3>Meta & Google Ad Funnels</h3>
+            <p>High-intent targeting, pixel setup, and scroll-stopping ad creatives made for consistent leads.</p>
+          </div>
+        </div>
+
+        <div class="work-preview wp-2 reveal">
+          <span class="wp-badge">🎬 Video Production</span>
+          <div>
+            <h3>Reels, Ad Edits & Shoots</h3>
+            <p>Dynamic cuts, crisp captions, sound design, and product shoots that hold viewer retention.</p>
+          </div>
+        </div>
+
+        <div class="work-preview wp-3 reveal">
+          <span class="wp-badge">🎨 Visual Design</span>
+          <div>
+            <h3>Posters, Flyers & Thumbnails</h3>
+            <p>Bold promotional posters and high-CTR thumbnails designed to stand out in crowded feeds.</p>
+          </div>
+        </div>
+
+        <div class="work-preview wp-4 reveal">
+          <span class="wp-badge">💻 Organic & Web</span>
+          <div>
+            <h3>SEO & Conversion Websites</h3>
+            <p>Fast, mobile-first websites optimized for Google Search so customers find you organically.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Our Services</span>
+        <h2>Complete Digital & Creative Solutions</h2>
+        <p>Pick a single service or combine Ads + Content + Web for complete business growth.</p>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-filter="all">All Services (10)</button>
+        <button class="tab-btn" data-filter="ads">Paid Ads & Leads</button>
+        <button class="tab-btn" data-filter="digital">Web, SEO & Social</button>
+        <button class="tab-btn" data-filter="creative">Editing, Shoot & Design</button>
+      </div>
+
+      <div class="services-grid">
+        <div class="srv-card reveal" data-category="ads">
+          <div class="srv-top">
+            <div class="srv-icon">📣</div>
+            <span class="srv-cat">Paid Ads</span>
+          </div>
+          <h3>Meta Ads & Meta Ads Manager</h3>
+          <p>High-ROI Facebook & Instagram ad campaigns, pixel tracking, audience testing, and full Ads Manager management.</p>
+        </div>
+
+        <div class="srv-card reveal" data-category="ads">
+          <div class="srv-top">
+            <div class="srv-icon">🔎</div>
+            <span class="srv-cat">Paid Ads</span>
+          </div>
+          <h3>Google Ads (Google AdWords)</h3>
+          <p>Capture high-intent buyers actively searching on Google Search, Display & YouTube Ads.</p>
+        </div>
+
+        <div class="srv-card reveal" data-category="ads">
+          <div class="srv-top">
+            <div class="srv-icon">🎯</div>
+            <span class="srv-cat">Leads</span>
+          </div>
+          <h3>Lead Generation & Campaign Management</h3>
+          <p>Complete lead funnels and continuous optimization focused on bringing quality inquiries at lower cost.</p>
+        </div>
+
+        <div class="srv-card reveal" data-category="digital">
+          <div class="srv-top">
+            <div class="srv-icon">📈</div>
+            <span class="srv-cat">Organic Growth</span>
+          </div>
+          <h3>SEO (Search Engine Optimization)</h3>
+          <p>Rank higher on Google organically and build long-term free traffic for your business.</p>
+        </div>
+
+        <div class="srv-card reveal" data-category="digital">
+          <div class="srv-top">
+            <div class="srv-icon">💻</div>
+            <span class="srv-cat">Development</span>
+          </div>
+          <h3>Website Development</h3>
+          <p>Fast, responsive, modern business websites & landing pages built to convert visitors into leads.</p>
+        </div>
+
+        <div class="srv-card reveal" data-category="digital">
+          <div class="srv-top">
+            <div class="srv-icon">📱</div>
+            <span class="srv-cat">Social Growth</span>
+          </div>
+          <h3>Social Media Marketing</h3>
+          <p>Strategic content planning, viral reel hooks, and organic growth tailored to your audience.</p>
+        </div>
+
+        <div class="srv-card reveal" data-category="digital">
+          <div class="srv-top">
+            <div class="srv-icon">🗓️</div>
+            <span class="srv-cat">Management</span>
+          </div>
+          <h3>Social Media Page Management</h3>
+          <p>Hands-free management of your Instagram, Facebook & LinkedIn pages with consistent, engaging posts.</p>
+        </div>
+
+        <div class="srv-card reveal" data-category="creative">
+          <div class="srv-top">
+            <div class="srv-icon">🎬</div>
+            <span class="srv-cat">Video</span>
+          </div>
+          <h3>Professional Video Editing</h3>
+          <p>Crisp Instagram Reels, YouTube videos, ad creatives, and motion graphics that keep viewers hooked.</p>
+        </div>
+
+        <div class="srv-card reveal" data-category="creative">
+          <div class="srv-top">
+            <div class="srv-icon">📸</div>
+            <span class="srv-cat">Production</span>
+          </div>
+          <h3>Photography & Video Shooting</h3>
+          <p>Clean product photography and brand video shoots that give your business a premium visual look.</p>
+        </div>
+
+        <div class="srv-card reveal" data-category="creative">
+          <div class="srv-top">
+            <div class="srv-icon">🎨</div>
+            <span class="srv-cat">Design</span>
+          </div>
+          <h3>Poster, Thumbnail & Flyers Designing</h3>
+          <p>Eye-catching promotional posters, high-CTR YouTube thumbnails, ad creatives, and business flyers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why-us" class="why-sec">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Why Work With Us?</span>
+        <h2>Why Brands Choose editzbyparinita</h2>
+        <p>Direct freelance speed, transparent communication via DM or Mail, and result-oriented creative work.</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card reveal">
+          <div class="why-check">✓</div>
+          <div>
+            <h4>Creative & Professional Work</h4>
+            <p>Modern edits, clean posters, and sharp ad copy that elevate your brand identity.</p>
+          </div>
+        </div>
+
+        <div class="why-card reveal">
+          <div class="why-check">✓</div>
+          <div>
+            <h4>Quality Work at Affordable Prices</h4>
+            <p>Smart freelance pricing tailored for startups, creators, and growing businesses.</p>
+          </div>
+        </div>
+
+        <div class="why-card reveal">
+          <div class="why-check">✓</div>
+          <div>
+            <h4>On-Time Project Delivery</h4>
+            <p>Your creatives, videos, websites, and campaigns delivered cleanly on schedule.</p>
+          </div>
+        </div>
+
+        <div class="why-card reveal">
+          <div class="why-check">✓</div>
+          <div>
+            <h4>Client Satisfaction & Support</h4>
+            <p>Quick replies and friendly support directly on Instagram DM or Email.</p>
+          </div>
+        </div>
+
+        <div class="why-card reveal">
+          <div class="why-check">✓</div>
+          <div>
+            <h4>Innovative Ideas & Smart Strategies</h4>
+            <p>Fresh creative angles and data-backed testing to keep engagement high and ad costs low.</p>
+          </div>
+        </div>
+
+        <div class="why-card reveal">
+          <div class="why-check">✓</div>
+          <div>
+            <h4>Focus on Brand Growth & Engagement</h4>
+            <p>Every asset is built with one goal: real inquiries, loyal followers, and sales.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="free-audit" class="audit-sec">
+    <div class="container">
+      <div class="audit-box reveal">
+        <div class="audit-left">
+          <div>
+            <span class="hero-pill">🎁 100% Free Audit • No Phone Required</span>
+            <h2>Get Your FREE Audit With editzbyparinita</h2>
+            <p>Want better leads, higher engagement, or cleaner ad creatives? Select what you want audited and reach out directly via <strong>Instagram DM</strong> or <strong>Email</strong>!</p>
+          </div>
+
+          <div class="direct-channels">
+            <a class="channel-btn" href="https://www.instagram.com/editzbyparinita?fqnt=NmhndGloZjAxbWpl" target="_blank" rel="noopener noreferrer">
+              <div>
+                <strong>📸 DM Directly on Instagram</strong>
+                <span>@editzbyparinita (Fastest Reply)</span>
+              </div>
+              <span>→</span>
+            </a>
+
+            <a class="channel-btn" href="mailto:parinita28082002@gmail.com">
+              <div>
+                <strong>✉️ Mail Us Directly</strong>
+                <span>parinita28082002@gmail.com</span>
+              </div>
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="audit-right">
+          <h3>Request Your Free Audit</h3>
+          <p>Tap what you want us to check, then fill in your details below:</p>
+
+          <div class="audit-chips" id="auditChips">
+            <span class="chip selected" data-topic="Meta Ads">📣 Meta Ads</span>
+            <span class="chip" data-topic="Google Ads">🔎 Google Ads</span>
+            <span class="chip" data-topic="Reels & Video Editing">🎬 Video Editing</span>
+            <span class="chip" data-topic="Posters & Thumbnails">🎨 Posters/Design</span>
+            <span class="chip" data-topic="Website & SEO">💻 Website/SEO</span>
+          </div>
+
+          <form name="free-audit" method="POST" data-netlify="true" id="auditForm">
+            <input type="hidden" name="form-name" value="free-audit" />
+            <input type="hidden" name="auditTopics" id="auditTopicsInput" value="Meta Ads" />
+
+            <div class="form-row">
+              <div class="field">
+                <label for="name">Your Name *</label>
+                <input type="text" id="name" name="name" placeholder="e.g. Ananya Verma" required />
+              </div>
+
+              <div class="field">
+                <label for="replyTo">Your Instagram ID or Email *</label>
+                <input type="text" id="replyTo" name="replyTo" placeholder="@username or email@gmail.com" required />
+              </div>
+
+              <div class="field">
+                <label for="business">Business / Brand Name</label>
+                <input type="text" id="business" name="business" placeholder="Your Business Name" />
+              </div>
+
+              <div class="field">
+                <label for="service">Primary Service Needed *</label>
+                <select id="service" name="service" required>
+                  <option value="Free Marketing & Ads Audit">Free Marketing & Ads Audit</option>
+                  <option value="Meta Ads & Meta Ads Manager">Meta Ads & Meta Ads Manager</option>
+                  <option value="Google Ads (AdWords)">Google Ads (Google AdWords)</option>
+                  <option value="Professional Video Editing">Professional Video Editing</option>
+                  <option value="Poster, Thumbnail & Flyers Designing">Poster, Thumbnail & Flyers Designing</option>
+                  <option value="Social Media Marketing & Management">Social Media Marketing & Management</option>
+                  <option value="Website Development & SEO">Website Development & SEO</option>
+                  <option value="Photography & Video Shooting">Photography & Video Shooting</option>
+                  <option value="Lead Generation Campaign">Lead Generation Campaign</option>
+                </select>
+              </div>
+
+              <div class="field full">
+                <label for="link">Instagram Page or Website Link (Optional)</label>
+                <input type="text" id="link" name="link" placeholder="https://instagram.com/yourpage" />
+              </div>
+
+              <div class="field full">
+                <label for="message">Tell us your goal *</label>
+                <textarea id="message" name="message" rows="3" placeholder="e.g. I want leads through Meta Ads and better reels/posters..." required></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-fire" style="width: 100%; font-size: 1rem;">
+              Submit & Send via DM / Mail →
+            </button>
+
+            <div class="success-card" id="successBox">
+              <div>✅ <strong>Request Saved!</strong> Click below to send your audit details directly to <strong>@editzbyparinita</strong> in Instagram DM or Email:</div>
+              <div class="success-actions">
+                <button type="button" id="copyDmBtn" class="mini-action" style="background: #e11d48; color: #fff;">
+                  📋 Copy & Open Instagram DM
+                </button>
+                <a id="emailBtn" href="mailto:parinita28082002@gmail.com" class="mini-action" style="background: #1c1917; color: #fff;">
+                  ✉️ Open Email App
+                </a>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-tag">FAQ</span>
+        <h2>Quick Answers Before You DM</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-q">Is the Marketing & Ads Audit really 100% free? <span>+</span></button>
+          <div class="faq-a">Yes! We review your Meta/Google Ads, Instagram page, posters, or website for free and share actionable growth suggestions with zero obligation.</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">How do I contact editzbyparinita directly? <span>+</span></button>
+          <div class="faq-a">Simply click any "DM @editzbyparinita" button to message us directly on Instagram, or email us at parinita28082002@gmail.com.</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">Can I start with a small freelance budget? <span>+</span></button>
+          <div class="faq-a">Absolutely! Our services are priced specifically for small businesses, creators, and startups looking for quality work at affordable freelance rates.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p><strong>editzbyparinita</strong> — Media Ads, Video Editing & Creative Growth Studio</p>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/editzbyparinita?fqnt=NmhndGloZjAxbWpl" target="_blank" rel="noopener noreferrer">Instagram: @editzbyparinita</a>
+        <span>•</span>
+        <a href="mailto:parinita28082002@gmail.com">parinita28082002@gmail.com</a>
+      </div>
+      <p style="margin-top: 10px; font-size: 0.82rem;">© 2026 editzbyparinita. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <a class="float-dm" href="https://www.instagram.com/editzbyparinita?fqnt=NmhndGloZjAxbWpl" target="_blank" rel="noopener noreferrer">
+    📩 DM @editzbyparinita
+  </a>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    menuBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
+    document.querySelectorAll('.nav-links a').forEach(a => {
+      a.addEventListener('click', () => navLinks.classList.remove('open'));
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const cards = document.querySelectorAll('.srv-card');
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.getAttribute('data-filter');
+        cards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    const chips = document.querySelectorAll('.chip');
+    const auditTopicsInput = document.getElementById('auditTopicsInput');
+    function updateTopics() {
+      const active = [...document.querySelectorAll('.chip.selected')].map(c => c.dataset.topic);
+      auditTopicsInput.value = active.length ? active.join(', ') : 'General Audit';
+    }
+    chips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        chip.classList.toggle('selected');
+        updateTopics();
+      });
+    });
+
+    document.querySelectorAll('.faq-q').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.parentElement.classList.toggle('open');
+      });
+    });
+
+    const form = document.getElementById('auditForm');
+    const successBox = document.getElementById('successBox');
+    const copyDmBtn = document.getElementById('copyDmBtn');
+    const emailBtn = document.getElementById('emailBtn');
+    let savedMessageText = '';
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const data = new FormData(form);
+
+      savedMessageText =
+        `Hi editzbyparinita! I want a Free Audit.\n` +
+        `Audit Focus: ${data.get('auditTopics')}\n` +
+        `Name: ${data.get('name')}\n` +
+        `Instagram/Email: ${data.get('replyTo')}\n` +
+        `Business: ${data.get('business') || 'N/A'}\n` +
+        `Service: ${data.get('service')}\n` +
+        `Link: ${data.get('link') || 'N/A'}\n` +
+        `Goal: ${data.get('message')}`;
+
+      emailBtn.href = `mailto:parinita28082002@gmail.com?subject=${encodeURIComponent('Free Audit Request - ' + data.get('name'))}&body=${encodeURIComponent(savedMessageText)}`;
+
+      if (window.location.protocol.startsWith('http')) {
+        fetch('/', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+          body: new URLSearchParams(data).toString()
+        }).catch(() => {});
+      }
+
+      successBox.style.display = 'block';
+      form.reset();
+    });
+
+    copyDmBtn.addEventListener('click', () => {
+      if (navigator.clipboard && savedMessageText) {
+        navigator.clipboard.writeText(savedMessageText).catch(() => {});
+      }
+      copyDmBtn.textContent = '✓ Copied! Opening DM...';
+      window.open('https://www.instagram.com/editzbyparinita?fqnt=NmhndGloZjAxbWpl', '_blank', 'noopener,noreferrer');
+    });
+  </script>
+</body>
+</html>
